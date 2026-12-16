@@ -1,0 +1,26 @@
+# Linux system information script
+# displays basic information about system 
+
+echo "=============================="
+echo "   System Information"
+echo "=============================="
+
+echo "User : $(whoami)"
+echo "Hostname: $(hostname)"
+
+echo "Kernel information:"
+uname-a
+
+echo "System-uptime :"
+uptime
+
+echo " Current date :"
+date
+
+echo "Cpu information :"
+lscpu | grep "model name"
+
+echo "Memory usage :"
+free-h
+
+
