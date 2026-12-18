@@ -1,6 +1,6 @@
-docker --version                ==> displays installed docker version
+docker --version                   ==> displays installed docker version
 
-docker --help                   ==> displays available docker commands
+docker --help                      ==> displays available docker commands
 
 ### image commands
 
