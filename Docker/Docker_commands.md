@@ -1,61 +1,89 @@
-docker --version                   ==> displays installed docker version
+### displays installed docker version
+docker --version
 
-docker --help                      ==> displays available docker commands
+### displays available docker commands
+docker --help   
 
-### image commands
 
-docker pull image_name           ==> downloads image from docker hub
+# image commands
 
-docker images                    ==> displays images stored locally
+### downloads image from docker hub
+docker pull image_name       
 
-docker image inspect image_name  ==> detailed info about image
+###  displays images stored locally
+docker images    
 
-docker rmi image_name            ==> removes image
+### detailed info about image
+docker image inspect image_name 
 
-docker search image_name         ==> search for a image
+### removes image
+docker rmi image_name           
 
-## container commands
+### search for a image
+docker search image_name         
 
-docker run image_name             ==> creates and starts a container using the image_name
+# container commands
 
-docker run -d image_name          ==> runs a container in background
+### creates and starts a container using the image_name
+docker run image_name             
 
-docker run -d --name  container_name image_name     ==> creates a container with name container_name
+### runs a container in background
+docker run -d image_name          
 
-docker run -d -p 80880:80 image_name                ==> maps port 8080 on host to port 80 inside container
+###  creates a container with name container_name
+docker run -d --name  container_name image_name     
 
-docker ps                              ==> list running containers
+### maps port 8080 on host to port 80 inside 
+docker run -d -p 80880:80 image_name               
 
-docker ps -a                           ==>  list all containers
+### list running containers
+docker ps                             
 
-docker stop container_name             ==>  stops a container
+### list all containers
+docker ps -a      
 
-docker start container_name            ==> starts a stopped container
+### stops a container
+docker stop container_name    
 
-docker restart conatiner_name          ==> restarts a container
+### starts a stopped container
+docker start container_name            
 
-docker rm container_name               ==> removes a container
+###  restarts a container
+docker restart conatiner_name          
 
-docker logs conatiner_name             ==> view container logs 
+###  removes a container
+docker rm container_name              
 
-docker logs -f container_name          ==>  fallow live logs
+### view container logs 
+docker logs conatiner_name             
 
-docker exec -it container_name bash    ==>  opens bash shell inside the container if installed
+###  follow live logs
+docker logs -f container_name        
 
-## cleanup commands
+### opens bash shell inside the container if installed
+docker exec -it container_name bash    
 
-docker container prune                ==> removes stopped containers
+# cleanup commands
 
-docker image prune                    ==>  removes stopped images
+###  removes stopped containers
+docker container prune               
 
-docker network prune                  ==>  removes unused network
+### removes stopped images
+docker image prune                   
 
-## system commands
+### removes unused network
+docker network prune                  
 
-docker system df                      ==>  display disk usage
+# system commands
 
-docker top container_name             ==>  displays running processes in a container
+### display disk usage
+docker system df                      
 
-docker stats                          ==> displays container resource usage
+### displays running processes in a container
+docker top container_name            
 
-docker events                         == > displays docker events
+### displays container resource usage
+docker stats      
+
+### displays docker events
+docker events                         
