@@ -2,7 +2,7 @@ docker --version  ==> displays installed docker version
 
 docker --help  ==> displays available docker commands
 
-##image commands
+### image commands
 
 docker pull image_name  ==> downloads image from docker hub
 
@@ -14,7 +14,7 @@ docker rmi image_name  ==> removes image
 
 docker search image_name  ==> search for a image
 
-##container commands
+## container commands
 
 docker run image_name   ==> creates and starts a container using the image_name
 
@@ -42,7 +42,7 @@ docker logs -f container_name  ==>  fallow live logs
 
 docker exec -it container_name bash  ==>  opens bash shell inside the container if installed
 
-##cleanup commands
+## cleanup commands
 
 docker container prune  ==> removes stopped containers
 
@@ -50,7 +50,7 @@ docker image prune  ==>  removes stopped images
 
 docker network prune  ==>  removes unused network
 
-##system commands
+## system commands
 
 docker system df  ==>  display disk usage
 
