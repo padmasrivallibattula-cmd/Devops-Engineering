@@ -167,8 +167,4 @@ After completing Docker Fundamentals, you should understand:
 - Essential Docker terminology.
 - Basic Docker commands.
 
-## Next Module
 
-**02 - Docker Commands**
-
-Learn and practise essential Docker commands for managing images, containers, networks, and volumes.
